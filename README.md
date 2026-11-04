@@ -2,11 +2,7 @@
 
 # 👋 你好，我是 伊晓瑞 | Hi, I'm Xavier Yi.
 
-**机器人控制与仿真硕⼠ | 寻找海外产品经理 (PM) / 技术支持工程师 (FAE) / 海外商务拓展 (BD) 机会**
-
-我毕业于**早稻田大学 (IPS)**，取得硕士学位，主要研究方向为前沿机器人技术的运动控制与系统集成。我不仅热爱钻研底层硬件与算法，更热衷于跨越技术与市场的鸿沟，将复杂的工程语言转化为直观的产品价值和商业解决方案。
-
-面对出海业务和跨国技术协作，我具备扎实的软硬件底层逻辑理解能力。无论是梳理产品需求、定位海外客户的技术痛点，还是进行跨部门与跨文化的沟通推进，我都能快速上手并提供可靠的技术与业务支持。
+我毕业于**早稻田大学 (IPS)**，取得硕士学位，主要研究方向为前沿机器人技术的运动控制与系统集成。
 
 ---
 
@@ -42,11 +38,7 @@
 
 # Hello, I'm Xavier
 
-**Robotics Researcher | Aspiring Overseas PM / FAE / BD**
-
-I hold a Master's degree from **Waseda University (IPS)**, specializing in the motion control and system integration of advanced robotics. Beyond my passion for exploring core hardware and algorithms, I am dedicated to bridging the gap between engineering and the market by translating complex technical concepts into intuitive product value and business solutions.
-
-For global business and cross-border technical collaboration, I possess a solid understanding of both hardware and software logic. Whether it's defining product requirements, troubleshooting technical pain points for overseas clients, or facilitating cross-functional and cross-cultural communication, I can quickly adapt and provide reliable support.
+I hold a Master's degree from **Waseda University (IPS)**, specializing in the motion control and system integration of advanced robotics. 
 
 ---
 
@@ -82,10 +74,6 @@ Beyond robotics and coding, I am an avid photography enthusiast (with a particul
 
 ### 联系方式 / Let's Connect!
 
-目前常驻中国山东，开放全球职业机会。无论是探讨机器人技术、产品策略，还是寻找潜在的合作，都欢迎随时联系我！
-
-Currently based in Tokyo, Japan, and open to global opportunities. Feel free to reach out for discussions on robotics, product strategy, or potential collaborations!
-
 * **Email:** xavieryi@126.com / xavieryi@fuji.waseda.jp
 * **LinkedIn:** https://www.linkedin.com/in/%E6%99%93%E7%91%9E-%E4%BC%8A-034331357/
-* **Location:** Shandong, China
+* **Location:** Shenzhen, China
