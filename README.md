@@ -6,7 +6,7 @@
 
 ## ▶️ 跑一遍看看
 
-🧪 给垂直攀爬搭过一套 Isaac Gym 训练环境。我先写观测和奖励，让 **PPO** 从简单的任务练起，再用课程学习一点点加难度。 [训练代码 ↗](https://github.com/XavierYi0924/Legged_GYM_Melew3Climb)
+🧪 给垂直双壁攀爬搭过一套 Isaac Gym 训练环境。我先写观测和奖励，让 **PPO** 从简单的任务练起，再用课程学习一点点加难度。 [训练代码 ↗](https://github.com/XavierYi0924/Legged_GYM_Melew3Climb)
 
 📐 也试过直接从轮端轨迹算动作。用**逆运动学**求出关节目标，再去 Choreonoid 跑一遍，看看动作有没有跟上。 [控制仿真 ↗](https://github.com/XavierYi0924/Choreonoid_Melew3Climb)
 
