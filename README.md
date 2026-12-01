@@ -1,4 +1,4 @@
-<img src="./assets/xavier-xa3.webp" width="1560" alt="Xavier Yi（伊晓瑞），ISFJ。像素小人穿着白色暗纹上衣，举着富士 X-A3 拍照。">
+<img src="./assets/xavier-xa3-pixel.webp" width="1560" alt="Xavier Yi（伊晓瑞），ISFJ。像素小人穿着白色暗纹上衣，举着富士 X-A3 拍照。">
 
 平时做运动控制、物理仿真和系统集成，常用 Python、C++ 和 ROS。我在早稻田大学 IPS 读的硕士。仿真里碰到动作跑偏，我会先想办法复现，再沿着日志和曲线找原因。🔎
 
