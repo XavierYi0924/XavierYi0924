@@ -1,30 +1,34 @@
 <img src="./assets/xavier-xa3-pixel.webp" width="1560" alt="Xavier Yi（伊晓瑞），ISFJ。像素小人穿着白色暗纹上衣，举着富士 X-A3 拍照。">
 
-平时做运动控制、物理仿真和系统集成，常用 Python、C++ 和 ROS。我在早稻田大学 IPS 读的硕士。仿真里碰到动作跑偏，我会先想办法复现，再沿着日志和曲线找原因。🔎
+👋 我是伊晓瑞，叫我 **Xavier** 就好。一个爱拍照、爱听歌的 **ISFJ**。🌿
 
-## 一个动作怎么跑起来？
+平时做运动控制、物理仿真和系统集成，常用 Python、C++ 和 ROS。硕士在早稻田大学 IPS 读的。仿真跑完，我常忍不住先翻曲线。哪儿拐了个意料之外的弯，就回去看看是哪一步出了岔子。🔎
 
-做垂直攀爬控制时，我在 Isaac Gym 里写观测和奖励，用 **PPO** 训练策略，再用课程学习一点点加大难度。另一条路线从轮端轨迹出发，用**逆运动学**算关节目标，在 Choreonoid 里看动作走得怎么样。 [🧪 PPO 训练代码](https://github.com/XavierYi0924/Legged_GYM_Melew3Climb) · [📐 控制仿真代码](https://github.com/XavierYi0924/Choreonoid_Melew3Climb)
+## ▶️ 跑一遍看看
 
-我也和合作者研究过三腿支撑时怎样调整质心，以及加减速会怎么改变载荷。这个问题我在 Jc-IFToMM 用英语讲过。 [📄 会议论文](https://www.jstage.jst.go.jp/article/jciftomm/8/0/8_1/_article/-char/en)
+🧪 给垂直攀爬搭过一套 Isaac Gym 训练环境。我先写观测和奖励，让 **PPO** 从简单的任务练起，再用课程学习一点点加难度。 [训练代码 ↗](https://github.com/XavierYi0924/Legged_GYM_Melew3Climb)
 
-## 相机、音乐和球赛
+📐 也试过直接从轮端轨迹算动作。用**逆运动学**求出关节目标，再去 Choreonoid 跑一遍，看看动作有没有跟上。 [控制仿真 ↗](https://github.com/XavierYi0924/Choreonoid_Melew3Climb)
 
-📷 喜欢富士的色彩。路上遇到一束好光，会想停下来拍一张。
+📄 只有三条腿撑着的时候，质心该往哪儿挪？我和合作者研究过这个问题，也在 Jc-IFToMM 用英语讲过。 [会议论文 ↗](https://www.jstage.jst.go.jp/article/jciftomm/8/0/8_1/_article/-char/en)
 
-🎹 从小学钢琴和二胡，也上过台。开琴行时办过公益活动，也做过乐器销售和音响租赁。
+## 🍿 歇一会儿
 
-🎧 听歌是爱好，耳机也是。一副耳机好不好听，我喜欢拿熟悉的歌试一试。🔌 数码设备也爱亲自上手，琢磨那些每天都会用到的小细节。
+📷 偏爱富士的色彩。路上看到好光，走过去了也会折回来拍一张。
 
-🏀 喜欢看篮球比赛，比分咬得越紧，就越想看到最后。
+🎹 小时候弹钢琴、拉二胡，也上过台。开琴行那会儿，卖过乐器、做过音响租赁，还办过社区公益活动。
 
-💬 中文、日语、英语都可以。想聊代码、照片、音乐或耳机，欢迎写信。 [📮 邮件](mailto:xavieryi@126.com)
+🎧 耳机发烧友。换副耳机会先放首熟歌，听听有什么细节会冒出来，也试试戴久了舒不舒服。🔌 数码设备也爱亲自上手，看看那些小设计用起来顺不顺手。
+
+🏀 喜欢看篮球。比分咬得越紧，就越想看看最后几个回合怎么打。
+
+有首歌值得戴上耳机听，欢迎发给我。也可以聊代码、照片和好球，中文、日语、英语都行。 [📮 给我写信](mailto:xavieryi@126.com)
 
 <details>
 <summary>🌏 English</summary>
 
-I'm Xavier Yi, an ISFJ. I work on motion control, simulation, and system integration with Python, C++, and ROS. I studied at Waseda University (IPS). The links above cover PPO training, inverse kinematics, and balance under three-leg support.
+Hi, I'm **Xavier Yi**, an ISFJ. I did my master's at Waseda University (IPS). I work on motion control, physics simulation, and system integration with Python, C++, and ROS. When a run looks odd, I like going back through the plots and logs to figure out where it went off track.
 
-I like Fujifilm colors, music, watching basketball, and trying out gadgets and headphones. I grew up playing piano and erhu and used to run a music shop.
+I have a soft spot for Fujifilm colors, music, and a close basketball game. I grew up playing piano and erhu and used to run a music shop. I also enjoy trying gadgets and testing headphones with a song I know by heart.
 
 </details>
